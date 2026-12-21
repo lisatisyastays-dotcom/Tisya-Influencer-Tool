@@ -28,36 +28,19 @@ export const VOICEOVER: VoiceoverConfig = {
   clipVolumeUnderVoice: 0,
 };
 
-export const INTRO_TITLE = "Take the Tour";
+export const INTRO_TITLE = "3 BHK Apartment Tour";
 export const OUTRO_CTA = "Book your stay — link in bio";
 
+// Tight ~26s reel cut: one beat per room, bedrooms 1-2-3 in order.
 export const clips: ClipData[] = [
-  { src: "01-entrance.mp4", label: "Welcome Home", durationInFrames: 480 },
-  {
-    src: "02-chandeliers.mp4",
-    label: "Statement Lighting",
-    durationInFrames: 90,
-  },
-  { src: "11-dining-area.mp4", label: "Dining Area", durationInFrames: 90 },
-  { src: "03-kitchen.mp4", label: "The Kitchen", durationInFrames: 105 },
-  {
-    src: "04-master-bedroom.mp4",
-    label: "Master Bedroom",
-    durationInFrames: 375,
-  },
-  {
-    src: "05-master-bedroom-2.mp4",
-    label: "Master Suite",
-    durationInFrames: 90,
-  },
-  {
-    src: "06-washroom-master-bedroom.mp4",
-    label: "Master Ensuite",
-    durationInFrames: 90,
-  },
-  { src: "07-bedroom-1.mp4", label: "Bedroom Two", durationInFrames: 105 },
-  { src: "08-washroom-1.mp4", label: "En-suite", durationInFrames: 150 },
-  { src: "09-bedroom-2.mp4", label: "Bedroom Three", durationInFrames: 105 },
-  { src: "10-washroom-2.mp4", label: "En-suite", durationInFrames: 90 },
-  { src: "12-pool.mp4", label: "The Pool", durationInFrames: 210 },
+  { src: "01-entrance.mp4", label: "Welcome Home", durationInFrames: 90 },
+  { src: "02-chandeliers.mp4", label: "Living Area", durationInFrames: 60 },
+  { src: "11-dining-area.mp4", label: "Dining Area", durationInFrames: 75 },
+  { src: "03-kitchen.mp4", label: "The Kitchen", durationInFrames: 90 },
+  { src: "04-master-bedroom.mp4", label: "Bedroom 1 · Master", durationInFrames: 105 },
+  { src: "06-washroom-master-bedroom.mp4", label: "Master Ensuite", durationInFrames: 60 },
+  { src: "07-bedroom-1.mp4", label: "Bedroom 2", durationInFrames: 90 },
+  { src: "09-bedroom-2.mp4", label: "Bedroom 3", durationInFrames: 90 },
+  { src: "10-washroom-2.mp4", label: "Ensuite Baths", durationInFrames: 60 },
+  { src: "12-pool.mp4", label: "The Pool", durationInFrames: 90 },
 ];
